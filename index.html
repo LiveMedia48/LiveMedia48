@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08080d">
+<title>Live Media Entertainment | Professional Audio & Events</title>
+<meta name="description" content="Live Media Entertainment - Professional sound, lighting and event experiences.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#09090e;color:#fff;font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#09090e;border-bottom:1px solid #292331;position:sticky;top:0;z-index:10}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px}
+.logo span{color:#b56aff}
+nav{display:flex;gap:30px;font-size:13px;color:#ddd}
+nav a:hover{color:#c084fc}
+.menu{display:none}
+.hero{min-height:650px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#09090e 5%,rgba(9,9,14,.88) 45%,rgba(9,9,14,.25)),url('https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1800') center/cover}
+.hero-content{max-width:720px}
+.tag{color:#c084fc;letter-spacing:4px;font-size:12px;font-weight:bold;margin-bottom:25px}
+h1{font-size:clamp(43px,7vw,82px);line-height:1.04;font-weight:900;letter-spacing:-2px}
+h1 span,.purple{color:#bd78ff}
+.hero p{color:#c4bdcc;line-height:1.8;margin:27px 0;max-width:560px;font-size:16px}
+.btn{display:inline-block;padding:16px 27px;background:#a344e8;border:1px solid #bd78ff;font-weight:bold;font-size:12px;letter-spacing:1px;transition:.3s}
+.btn:hover{background:#fff;color:#09090e}
+.btn-outline{background:transparent;margin-left:10px}
+.section{padding:100px 8%}
+.section-head{margin-bottom:45px}
+.section-head small{color:#bd78ff;letter-spacing:3px;font-weight:bold}
+.section-head h2{font-size:clamp(30px,4vw,45px);margin-top:13px}
+.section-head p{color:#aaa;line-height:1.8;margin-top:15px;max-width:650px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{background:#121019;border:1px solid #292331;overflow:hidden;transition:.3s}
+.service:hover{transform:translateY(-7px);border-color:#a344e8}
+.service img{width:100%;height:220px;object-fit:cover;display:block}
+.service-content{padding:25px}
+.service h3{font-size:20px;margin-bottom:12px}
+.service p{font-size:14px;color:#aaa;line-height:1.8}
+.service a{display:inline-block;margin-top:20px;color:#c084fc;font-size:12px;font-weight:bold}
+.feature{background:linear-gradient(120deg,#21112d,#0d0b13);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+.feature img{width:100%;max-height:420px;object-fit:cover}
+.feature h2{font-size:clamp(30px,4vw,46px);margin:18px 0}
+.feature p{color:#bbb;line-height:1.9;margin-bottom:25px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project{height:290px;position:relative;overflow:hidden}
+.project img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.project:hover img{transform:scale(1.06)}
+.project div{position:absolute;bottom:0;padding:25px;width:100%;background:linear-gradient(transparent,#000)}
+.project h3{font-size:22px}
+.contact{background:#171020;text-align:center;padding:90px 20px}
+.contact h2{font-size:clamp(30px,5vw,48px);margin-bottom:20px}
+.contact p{color:#bbb;margin-bottom:30px}
+.social-links{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:145px;padding:13px 20px;border:0;border-radius:7px;color:#fff;font-size:13px;font-weight:700;letter-spacing:.3px;transition:.25s}
+.social-links a:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.social-links a.whatsapp{background:#25D366}
+.social-links a.facebook{background:#1877F2}
+.social-links a.instagram{background:linear-gradient(45deg,#feda75,#fa7e1e 30%,#d62976 65%,#962fbf 85%,#4f5bd5)}
+.social-links svg{width:20px;height:20px;fill:currentColor;flex:none}
+footer{padding:35px 8%;border-top:1px solid #292331;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#999;font-size:13px}
+footer span{color:#c084fc}
+
+.lab-details{background:#0d0b13;border-top:1px solid #292331;border-bottom:1px solid #292331}
+.lab-intro{max-width:850px;color:#bbb;line-height:1.85;margin-bottom:35px}
+.lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.lab-card{background:#121019;border:1px solid #292331;padding:26px}
+.lab-card h3{color:#c084fc;font-size:19px;margin-bottom:14px}
+.lab-card p,.lab-card li{color:#bdb6c7;font-size:14px;line-height:1.8}
+.lab-card ul,.lab-card ol{padding-left:20px}
+.lab-card li{margin:5px 0}
+.lab-link{display:inline-block;margin-top:28px}
+.lab-note{margin-top:22px;padding:20px;border-left:3px solid #a344e8;background:#171020;color:#aaa;font-size:13px;line-height:1.8}
+@media(max-width:800px){.lab-grid{grid-template-columns:1fr}}
+
+@media(max-width:800px){
+ header{height:auto;min-height:75px;padding:20px 5%;flex-wrap:wrap;gap:18px}
+ nav{gap:16px;flex-wrap:wrap}
+ .hero{min-height:570px;padding:80px 7%;background-position:60%}
+ .services{grid-template-columns:1fr}
+ .feature{grid-template-columns:1fr}
+ .projects{grid-template-columns:1fr}
+ .section{padding:75px 7%}
+ .service img{height:230px}
+}
+@media(max-width:420px){
+ .logo{font-size:17px}
+ nav{font-size:12px;gap:13px}
+ .btn{padding:14px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <a class="logo" href="#home">LIVE MEDIA <span>ENTERTAINMENT</span></a>
+ <nav>
+  <a href="#home">HOME</a>
+  <a href="#services">SERVICES</a>
+  <a href="#projects">PROJECTS</a>
+  <a href="#about">ABOUT</a>
+  <a href="#contact">CONTACT</a>
+  <a href="https://livemedia48.github.io/Live-Media-Acoustic-Lab/">ACOUSTIC LAB</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">PROFESSIONAL AUDIO · LIGHTING · EVENTS</div>
+  <h1>WE CREATE<br><span>EXPERIENCES.</span></h1>
+  <p>Bringing sound, lighting and entertainment together to create unforgettable live experiences.</p>
+  <a class="btn" href="#services">EXPLORE OUR WORLD →</a>
+  <a class="btn btn-outline" href="#contact">CONTACT US</a>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <div class="section-head">
+  <small>WHAT WE DO</small>
+  <h2>OUR <span class="purple">EXPERTISE</span></h2>
+  <p>Professional solutions designed to bring every event to life.</p>
+ </div>
+
+ <div class="services">
+  <article class="service">
+   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=900" alt="Live sound event">
+   <div class="service-content">
+    <h3>Professional Sound</h3>
+    <p>Powerful audio experiences and professional live sound solutions.</p>
+    <a href="#contact">EXPLORE MORE →</a>
+   </div>
+  </article>
+
+  <article class="service">
+   <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=900" alt="Stage lighting">
+   <div class="service-content">
+    <h3>Stage & Lighting</h3>
+    <p>Creative lighting and stage experiences for unforgettable events.</p>
+    <a href="#contact">EXPLORE MORE →</a>
+   </div>
+  </article>
+
+  <article class="service">
+   <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900" alt="Event production">
+   <div class="service-content">
+    <h3>Event Production</h3>
+    <p>Technical planning and production for live entertainment events.</p>
+    <a href="#contact">EXPLORE MORE →</a>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="section feature" id="about">
+ <div>
+  <small class="purple">ABOUT LIVE MEDIA</small>
+  <h2>PASSION FOR<br>PERFECTION.</h2>
+  <p>Live Media Entertainment is built around creativity, technology and the passion for delivering exceptional entertainment experiences.</p>
+  <a class="btn" href="#contact">GET IN TOUCH →</a>
+ </div>
+ <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=1000" alt="Live entertainment">
+</section>
+
+
+<section class="section lab-details" id="acoustic-lab">
+ <div class="section-head">
+  <small>ENGINEERING & INNOVATION</small>
+  <h2>LIVE MEDIA <span class="purple">ACOUSTIC LAB</span></h2>
+ </div>
+ <p class="lab-intro">Explore our professional subwoofer array design and acoustic simulation platform, developed for live sound engineers and audio professionals. The Acoustic Lab helps you visualize subwoofer configurations, study their interaction and prepare practical DSP settings.</p>
+
+ <div class="lab-grid">
+  <article class="lab-card">
+   <h3>Array Design & Configuration</h3>
+   <ul>
+    <li>End-Fire and Cardioid array modes.</li>
+    <li>Horizontal Line Stack and Vertical Stack arrangements.</li>
+    <li>Configurable arrays from 2 to 6 subwoofers.</li>
+    <li>Adjustable cabinet spacing from 0.1 m to 3 m.</li>
+    <li>Individual cabinet direction, position, delay, polarity, gain and mute controls.</li>
+    <li>Adjustable frequency, sound speed, audience range, reference level and simulation quality.</li>
+   </ul>
+  </article>
+  <article class="lab-card">
+   <h3>Acoustic Analysis & Visualization</h3>
+   <ul>
+    <li>Physical cabinet layout in Top View and Side View.</li>
+    <li>Acoustic coverage and relative pressure heatmap.</li>
+    <li>Polar response visualization.</li>
+    <li>Frequency response and phase response graphs.</li>
+    <li>Forward level and rear rejection estimates.</li>
+    <li>Wavelength and delay span calculations.</li>
+    <li>DSP output table with Copy DSP function.</li>
+   </ul>
+  </article>
+  <article class="lab-card">
+   <h3>Save, Load & Export</h3>
+   <ul>
+    <li>Save the current setup locally on your device.</li>
+    <li>Load a previously saved setup on the same browser and device.</li>
+    <li>Export cabinet configuration data as a CSV file.</li>
+    <li>Copy the displayed DSP settings for reference.</li>
+   </ul>
+  </article>
+  <article class="lab-card">
+   <h3>How to Use the Acoustic Lab</h3>
+   <ol>
+    <li>Choose End-Fire or Cardioid mode.</li>
+    <li>Select Horizontal Line Stack or Vertical Stack.</li>
+    <li>Set the number of subwoofers and cabinet spacing.</li>
+    <li>Adjust frequency, sound speed and audience range.</li>
+    <li>Review cabinet positions and individual DSP controls.</li>
+    <li>Study the coverage, polar, frequency and phase displays.</li>
+    <li>Review the DSP output, then save or export your setup.</li>
+   </ol>
+  </article>
+ </div>
+ <div class="lab-note"><strong>Technical Note:</strong> The Acoustic Lab uses a mathematical coherent point-source pressure-summation model to estimate array behaviour. It is an educational and design-support tool, not a substitute for on-site acoustic measurements. Real-world results also depend on loudspeaker cabinet directivity, venue acoustics, boundaries, ground conditions and deployment accuracy.</div>
+ <a class="btn lab-link" href="https://livemedia48.github.io/Live-Media-Acoustic-Lab/">OPEN ACOUSTIC LAB →</a>
+</section>
+
+<section class="section" id="projects">
+ <div class="section-head">
+  <small>OUR WORK</small>
+  <h2>LIVE THE <span class="purple">EXPERIENCE</span></h2>
+  <p>Every event deserves an extraordinary experience.</p>
+ </div>
+ <div class="projects">
+  <div class="project">
+   <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1000" alt="Concert production">
+   <div><h3>Live Concerts</h3></div>
+  </div>
+  <div class="project">
+   <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1000" alt="Stage event">
+   <div><h3>Stage Experiences</h3></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <small class="purple">LET'S CREATE SOMETHING AMAZING</small>
+ <h2>LET'S WORK <span class="purple">TOGETHER.</span></h2>
+ <p>Have an event or project in mind? Let's connect.</p>
+ <a class="btn" href="mailto:info@livemediaentertainment.com">CONTACT US →</a>
+ <div class="social-links" id="socialLinks" aria-label="Connect with Live Media Entertainment">
+  <p>Loading contact links...</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div>© 2026 <span>LIVE MEDIA ENTERTAINMENT</span>. All Rights Reserved.</div>
+ <div>Professional Audio · Lighting · Entertainment</div>
+</footer>
+
+
+<script>
+async function loadSocialLinks(){
+  const container=document.getElementById("socialLinks");
+  try{
+    const response=await fetch("/api/admin/social-links",{cache:"no-store"});
+    if(!response.ok) throw new Error("Contact links unavailable");
+    const links=await response.json();
+    container.replaceChildren();
+    links.forEach(link=>{
+      if(!link || typeof link.platform!=="string" || typeof link.url!=="string") return;
+      const anchor=document.createElement("a");
+      anchor.className="social-link";
+      anchor.href=link.url;
+      anchor.textContent=link.platform;
+      anchor.target="_blank";
+      anchor.rel="noopener noreferrer";
+      container.appendChild(anchor);
+    });
+    if(!container.children.length) container.textContent="Contact links will be available soon.";
+  }catch(error){
+    container.textContent="Contact links are temporarily unavailable.";
+  }
+}
+loadSocialLinks();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=LiveMedia48&label=Profile%20Views&color=00ff41&style=flat" alt="Profile Views" />
+  
+  <a href="https://livemedia48.github.io/LiveMedia48/sayhi.html"><img src="https://img.shields.io/badge/Say_Hi-FFD700?style=flat&logo=telegram&logoColor=black" alt="Say Hi 👋🏻" /></a>
+</p>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=35&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%5B+SYSTEM+LOADING...%5D;%5B+ACCESS+GRANTED+%5D;Live+Media+Entertainment" alt="Typing SVG" />
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=HACK+THE+PLANET;Offensive+Security+%7C+Automation" alt="Typing SVG" />
+
+</div>
+
+<h3 align="center">[ 💀 Offensive Security Enthusiast | ⚙️ Automation Builder | 🐧 Linux Power User ]</h3>
+<p align="center">📍 India | 🌐 <i>"The quieter you become, the more you are able to hear."</i></p>
+
+---
+
+### `> whoami`
+
+```bash
+[+] Initializing profile...
+[+] Access Level: Root
+[+] Status: Active
+
+$ echo "I build automation scripts, explore vulnerabilities, and automate everything."
+I build automation scripts, explore vulnerabilities, and automate everything.
+
+$ cat /etc/role
+[ Security Researcher ] | [ Bot Developer ] | [ Tech Tinkerer ]
+```
+
+---
+
+### `> cat /etc/skills.conf`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
+</div>
+
+---
+
+### `> ls -la /my-projects`
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Live-Media Bot</h3>
+      <p align="center">WhatsApp automation bot using Node.js and Baileys.</p>
+      <p align="center">
+        <a href="https://github.com/LiveMedia48/Live-Media">
+          <img src="https://img.shields.io/badge/ACCESS_REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">Live-media-Bot-2026</h3>
+      <p align="center">Next-gen smart tool for WhatsApp automation and interaction.</p>
+      <p align="center">
+        <a href="https://github.com/LiveMedia48/Live-media-Bot-2026">
+          <img src="https://img.shields.io/badge/ACCESS_REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `> ./load_modules --verbose`
+
+<div style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 15px; font-family: 'Fira Code', monospace; color: #c9d1d9; line-height: 1.5;">
+
+```bash
+[+] Initializing security modules...
+[+] Loading offensive toolkit...
+[+] Loading reconnaissance modules...
+[+] Loading exploitation frameworks...
+
+[ 🔴 OFFENSIVE ] Burp Suite · Metasploit · Nmap · ffuf
+[ 🟡 RECON     ] Subfinder · Amass · httpx · Nuclei
+[ 🟢 EXPLOIT   ] SQLi · XSS · SSRF · RCE · PrivEsc
+[ 🔵 RED TEAM  ] C2 Frameworks · AV/EDR Evasion
+[ 🟣 BLUE TEAM ] SIEM · Threat Hunting · Incident Response
+[ ⚪ DEV       ] Python · Bash · Node.js · Git · Docker
+
+[+] All modules loaded successfully.
+[+] System ready. Access granted.
+```
+
+</div>
+
+---
+
+### `> ./stats --matrix`
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=LiveMedia48&theme=chartreuse-dark&hide_border=true&background=0D1117&stroke=3FB950&ring=3FB950&fire=3FB950&currStreakNum=3FB950&currStreakLabel=3FB950" alt="GitHub Streak" height="160" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiveMedia48&layout=donut&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Top Languages" height="160" />
+
+<br><br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=LiveMedia48&theme=matrix&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LiveMedia48&bg_color=0D1117&color=3FB950&line=3FB950&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+
+</div>
+
+---
+
+### `> connect --website`
+
+<div align="center">
+
+<a href="https://livemedia48.github.io/LiveMedia48/">
+<img src="https://img.shields.io/badge/Live_Media_Entertainment-Website-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Live Media Entertainment Website">
+</a>
+
+</div>
+
+---
+
+### `> ./metrics --live`
+
+<div align="center">
+
+<img src="./github-metrics.svg" alt="LiveMedia48 GitHub Metrics" width="100%" />
+
+<sub>Automated GitHub Profile Analytics · Updated Daily</sub>
+
+</div>
