@@ -14,7 +14,7 @@ render_figlet() {
       if (row==height) { code++; row=0; if (code>126) exit }
     }
     END {
-      alphabet = " !\"#$%&\047()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
+      alphabet = " !\"#$%&\047()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"
       for (r=1;r<=height;r++) {
         out=""
         for (i=1;i<=length(text);i++) {
