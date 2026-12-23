@@ -966,19 +966,24 @@
                       <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                       <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                       <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                    </g>
+                    <g transform="translate(-3.4, 8)">
+                      <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                      <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                      <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                     </g></g></g></svg></div>
 <b>    0</b> consecutive days with commits
-<b>~5.42</b> commits per day in average
+<b>~5.39</b> commits per day in average
 </div>
 
 
-<div class="stdin"><span class="ps1-path">livemedia48@metrics</span>:<span class="ps1-location">~</span>$ locale</div><div class="stdout"><b>TYPESCRIPT  </b> [################### ] 94.01%
+<div class="stdin"><span class="ps1-path">livemedia48@metrics</span>:<span class="ps1-location">~</span>$ locale</div><div class="stdout"><b>TYPESCRIPT  </b> [################### ] 94.00%
 <b>JAVASCRIPT  </b> [#                   ] 2.60 %
 <b>KOTLIN      </b> [#                   ] 2.07 %
 <b>SHELL       </b> [#                   ] 0.61 %
 <b>C++         </b> [#                   ] 0.33 %
-<b>PYTHON      </b> [#                   ] 0.31 %
-<b>HTML        </b> [#                   ] 0.03 %
+<b>PYTHON      </b> [#                   ] 0.32 %
+<b>HTML        </b> [#                   ] 0.04 %
 <b>RUBY        </b> [#                   ] 0.03 %
 </div>
 </pre>
